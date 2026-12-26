@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<title>999 指揮官</title>
+<meta name="description" content="3D 救援調派策略遊戲。喺屯門、天水圍・元朗、沙田嘅 1:1 真實地圖，指揮救護車、消防車同警車。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="999 指揮官">
+<meta property="og:description" content="3D 救援調派策略遊戲。喺屯門、天水圍・元朗、沙田嘅 1:1 真實地圖，指揮救護車、消防車同警車。">
+<meta property="og:url" content="https://nickhkhk.github.io/commander999/">
+<meta property="og:image" content="https://nickhkhk.github.io/commander999/docs/og.jpg">
+<meta property="og:locale" content="zh_HK">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d8152c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="999 指揮官">
+<link rel="icon" type="image/png" href="icon/icon-64.png">
+<link rel="apple-touch-icon" href="icon/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="font/font.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+<div id="sky"></div>
+<canvas id="gl" aria-label="3D 城市地圖"></canvas>
+<canvas id="ov"></canvas>
+<div id="hud" hidden>
+  <div id="top"><div class="grp" id="tl"></div><div id="cash"></div><div class="grp" id="tr"></div></div>
+  <div id="calls" aria-label="事故清單"></div>
+  <div id="skills"></div>
+  <div id="verd" hidden></div>
+  <div id="tut" hidden></div>
+  <div id="radio" aria-live="polite"></div>
+  <div id="deck"><div id="panel"></div></div>
+</div>
+<div id="arr" hidden><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 4h20v28h14L32 60 8 32h14z" fill="#ffc400" stroke="#17181c" stroke-width="4" stroke-linejoin="round"/></svg></div>
+<div id="big" hidden></div>
+<div id="scr"><div class="load"><h1>999<br>指揮官</h1><p id="ld">載入真實地圖</p></div></div>
+</div>
+<script src="lib/three.min.js"></script>
+<script src="js/screen.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/music.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/bin.js"></script>
+<script src="js/net.js"></script>
+<script src="js/bays.js"></script>
+<script src="js/traffic.js"></script>
+<script src="data/geo.js"></script>
+<script src="js/data.js"></script>
+<script src="js/cases.js"></script>
+<script src="js/city.js"></script>
+<script src="js/store.js"></script>
+<script src="js/duty.js"></script>
+<script src="js/ask.js"></script>
+<script src="js/chase.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/art.js"></script>
+<script src="js/models.js"></script>
+<script src="js/fleet.js"></script>
+<script src="js/base.js"></script>
+<script src="js/sight.js"></script>
+<script src="js/tex.js"></script>
+<script src="js/paint.js"></script>
+<script src="js/bldg.js"></script>
+<script src="js/world.js"></script>
+<script src="js/props.js"></script>
+<script src="js/petrol.js"></script>
+<script src="js/wreck.js"></script>
+<script src="js/gfx.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/cars.js"></script>
+<script src="js/view.js"></script>
+<script src="js/tutor.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/foley.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

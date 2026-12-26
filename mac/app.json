@@ -1,0 +1,28 @@
+{
+  "title": "999 指揮官",
+  "exe": "Commander999",
+  "id": "com.nickhkhk.commander999",
+  "version": "23.1",
+  "appDir": "Commander999",
+  "category": "public.app-category.strategy-games",
+  "copyright": "",
+  "credits": "地圖資料：地政總署、運輸署、路政署、土木工程拓展署，按「資料一線通」條款使用。輕鐵路線及部分行車線：© OpenStreetMap 貢獻者（ODbL）。字型：Noto Sans HK（SIL OFL）。詳情見遊戲「設定」內「地圖資料」。",
+  "background": "#8fd6f5",
+  "width": 1440,
+  "height": 900,
+  "minWidth": 640,
+  "minHeight": 420,
+  "offline": true,
+  "beforeClose": "typeof Main !== 'undefined' && Main.keep()",
+  "electron": "45.8.2",
+  "langs": [
+    "en",
+    "zh_TW",
+    "zh_CN"
+  ],
+  "icon": "icon-1024.png",
+  "game": "game",
+  "licenses": [
+    "../font/OFL-NotoSansHK.txt"
+  ]
+}
